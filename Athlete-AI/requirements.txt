@@ -1,0 +1,6 @@
+streamlit>=1.45,<2
+pandas>=1.4
+# HTTP client SDK for Groq's OpenAI-compatible endpoint
+openai>=1.75,<4
+python-dotenv>=1.0,<2
+pytest>=8,<10
